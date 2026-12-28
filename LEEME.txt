@@ -1,0 +1,21 @@
+QUMARA - mod para Minecraft 1.21.1 Fabric
+
+COMO SACAR EL .JAR EN GITHUB
+1. Descomprime este zip en tu PC.
+2. Crea un repositorio nuevo y sube TODO el contenido de la carpeta "qumara"
+   (build.gradle debe quedar en la raiz, no dentro de otra carpeta).
+3. La carpeta .github suele estar oculta. Si no se subio: Add file > Create new file,
+   nombre .github/workflows/build.yml y pega el texto de COPIA_build.yml.txt
+4. Pestana Actions > build > espera el check verde > descarga "qumara-jar".
+5. Usa qumara-1.0.0.jar (no el que termina en -sources) junto con Fabric API.
+
+SI SALE ERROR (X roja): copia las lineas que dicen "error:" y mandalas.
+
+COMO JUGAR (pestana creativa "Qumara")
+- Coloca el Bulbo y acercate: despierta, sale la cinematica y empieza la pelea.
+- Barrido: circulo rojo, sal antes de que se llene.
+- Lanza frutas (algunas dejan humo rosa que infecta: usa la Pastilla; las Bulbas la sueltan).
+- Al 75, 50 y 25 % se protege: golpea las Bulbas y lanza los Pimpollos Florales a los Pimpollos Grandes.
+- Si te agarra, pulsa SALTO 20 veces.
+- Desde la segunda fase salen zombies del suelo. En la fase final dispara sin parar.
+- Necesita un sitio abierto muy grande (unos 35 bloques a cada lado).
